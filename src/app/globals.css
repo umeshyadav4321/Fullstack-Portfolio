@@ -4,12 +4,15 @@
   :root {
     --bg-primary: #050811;
     --bg-secondary: #0b1120;
-    --bg-glass: rgba(15, 23, 42, 0.65);
-    --bg-glass-hover: rgba(30, 41, 59, 0.8);
+    --bg-card: rgba(15, 23, 42, 0.65);
+    --bg-card-hover: rgba(30, 41, 59, 0.85);
+    --bg-pill: rgba(15, 23, 42, 0.6);
     --border-glass: rgba(255, 255, 255, 0.1);
     --border-glass-glow: rgba(6, 182, 212, 0.4);
+    --border-timeline: rgba(30, 41, 59, 0.8);
     --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
+    --text-muted: #64748b;
     --accent-cyan: #06b6d4;
     --accent-violet: #8b5cf6;
     --accent-glow: rgba(6, 182, 212, 0.15);
@@ -17,18 +20,21 @@
   }
 
   .light {
-    --bg-primary: #f8fafc;
+    --bg-primary: #f1f5f9;
     --bg-secondary: #ffffff;
-    --bg-glass: rgba(255, 255, 255, 0.75);
-    --bg-glass-hover: rgba(241, 245, 249, 0.9);
-    --border-glass: rgba(0, 0, 0, 0.08);
-    --border-glass-glow: rgba(2, 132, 199, 0.4);
+    --bg-card: rgba(255, 255, 255, 0.88);
+    --bg-card-hover: #ffffff;
+    --bg-pill: rgba(241, 245, 249, 0.95);
+    --border-glass: rgba(148, 163, 184, 0.25);
+    --border-glass-glow: rgba(2, 132, 199, 0.5);
+    --border-timeline: rgba(203, 213, 225, 0.9);
     --text-primary: #0f172a;
-    --text-secondary: #475569;
+    --text-secondary: #334155;
+    --text-muted: #475569;
     --accent-cyan: #0284c7;
-    --accent-violet: #6366f1;
-    --accent-glow: rgba(2, 132, 199, 0.12);
-    --shadow-cyber: 0 10px 30px -5px rgba(0, 0, 0, 0.08);
+    --accent-violet: #7c3aed;
+    --accent-glow: rgba(2, 132, 199, 0.15);
+    --shadow-cyber: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
   }
 }
 
@@ -42,7 +48,7 @@ body {
 
 /* Glassmorphism utility classes */
 .glass-card {
-  background: var(--bg-glass);
+  background: var(--bg-card);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-glass);
@@ -51,16 +57,105 @@ body {
 }
 
 .glass-card:hover {
-  background: var(--bg-glass-hover);
+  background: var(--bg-card-hover);
   border-color: var(--border-glass-glow);
-  box-shadow: 0 0 25px rgba(6, 182, 212, 0.2), var(--shadow-cyber);
+  box-shadow: 0 8px 30px rgba(6, 182, 212, 0.15), var(--shadow-cyber);
 }
 
 .glass-nav {
-  background: var(--bg-glass);
+  background: var(--bg-card);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-glass);
+}
+
+/* Light mode specific soothing overrides for readability */
+.light .text-slate-100 {
+  color: #0f172a !important;
+}
+
+.light .text-slate-200 {
+  color: #1e293b !important;
+}
+
+.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+.light .text-cyan-300,
+.light .text-cyan-400 {
+  color: #0369a1 !important;
+}
+
+.light .text-violet-300,
+.light .text-violet-400 {
+  color: #6d28d9 !important;
+}
+
+.light .bg-cyan-500\/10 {
+  background-color: rgba(2, 132, 199, 0.1) !important;
+}
+
+.light .bg-violet-500\/10 {
+  background-color: rgba(124, 58, 237, 0.1) !important;
+}
+
+.light .border-cyan-500\/20,
+.light .border-cyan-500\/30 {
+  border-color: rgba(2, 132, 199, 0.3) !important;
+}
+
+.light .border-violet-500\/20,
+.light .border-violet-500\/30 {
+  border-color: rgba(124, 58, 237, 0.3) !important;
+}
+
+.light .border-slate-800\/50,
+.light .border-slate-800\/60,
+.light .border-slate-800\/80,
+.light .border-slate-700\/50,
+.light .border-slate-700\/60 {
+  border-color: rgba(203, 213, 225, 0.8) !important;
+}
+
+.light .bg-slate-900\/40,
+.light .bg-slate-900\/60,
+.light .bg-slate-800\/60 {
+  background-color: #f8fafc !important;
+  border-color: rgba(226, 232, 240, 0.9) !important;
+}
+
+.light .bg-slate-950\/60 {
+  background-color: #f8fafc !important;
+}
+
+.light .bg-slate-900 {
+  background-color: #f1f5f9 !important;
+}
+
+.light input,
+.light textarea {
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.light footer {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
 }
 
 /* Cyber Glow Text & Borders */

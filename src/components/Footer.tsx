@@ -43,15 +43,17 @@ export default function Footer() {
           >
             <LinkedinIcon className="w-4 h-4" />
           </a>
-          <a
-            href={PORTFOLIO_DATA.personal.socials.twitter}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2.5 rounded-full glass-card hover:text-cyan-400 transition-colors"
-            aria-label="Twitter"
-          >
-            <TwitterIcon className="w-4 h-4" />
-          </a>
+          {'twitter' in PORTFOLIO_DATA.personal.socials && (PORTFOLIO_DATA.personal.socials as Record<string, string>).twitter && (
+            <a
+              href={(PORTFOLIO_DATA.personal.socials as Record<string, string>).twitter}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 rounded-full glass-card hover:text-cyan-400 transition-colors"
+              aria-label="Twitter"
+            >
+              <TwitterIcon className="w-4 h-4" />
+            </a>
+          )}
           <a
             href={PORTFOLIO_DATA.personal.socials.email}
             className="p-2.5 rounded-full glass-card hover:text-cyan-400 transition-colors"

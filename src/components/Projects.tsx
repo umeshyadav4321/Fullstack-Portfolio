@@ -81,9 +81,20 @@ export default function Projects() {
                   <h3 className="text-xl font-bold text-slate-100 group-hover:text-cyan-400 transition-colors mb-2">
                     {project.title}
                   </h3>
-                  <p className="text-sm text-slate-400 mb-6 leading-relaxed">
+                  <p className="text-sm text-slate-400 mb-4 leading-relaxed">
                     {project.description}
                   </p>
+
+                  {project.points && project.points.length > 0 && (
+                    <ul className="space-y-1.5 mb-6 text-xs text-slate-300">
+                      {project.points.map((pt, pIdx) => (
+                        <li key={pIdx} className="flex items-start gap-2">
+                          <span className="text-cyan-400 font-bold mt-0.5">•</span>
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
 
                 <div>

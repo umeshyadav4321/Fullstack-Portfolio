@@ -14,12 +14,7 @@ export default function Hero() {
       spread: 80,
       origin: { y: 0.4 },
     });
-    const link = document.createElement("a");
-    link.href = PORTFOLIO_DATA.personal.resumeUrl;
-    link.download = `${PORTFOLIO_DATA.personal.name.replace(/\s+/g, "_")}_Resume.pdf`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    window.open(PORTFOLIO_DATA.personal.resumeUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -40,14 +35,14 @@ export default function Hero() {
 
         {/* Profile Photo Avatar with Cyber Glow Ring */}
         <div className="relative group mb-8">
-          <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 to-violet-600 rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-500 group-hover:scale-105"></div>
-          <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border-2 border-white/20 glass-card">
+          <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 via-sky-500 to-violet-600 rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-500 group-hover:scale-105"></div>
+          <div className="relative w-44 h-44 sm:w-52 sm:h-52 rounded-full overflow-hidden border-2 border-cyan-400/60 shadow-2xl bg-gradient-to-b from-slate-800/80 via-slate-900 to-slate-950 flex items-center justify-center">
             <Image
-              src={PORTFOLIO_DATA.personal.avatar}
+              src="/profile-clean.png"
               alt={PORTFOLIO_DATA.personal.name}
               fill
-              sizes="(max-width: 768px) 144px, 176px"
-              className="object-cover group-hover:scale-110 transition-transform duration-500"
+              sizes="(max-width: 768px) 176px, 208px"
+              className="object-cover object-top scale-100 group-hover:scale-105 transition-transform duration-500"
               priority
             />
           </div>
@@ -61,9 +56,22 @@ export default function Hero() {
           </span>
         </h1>
 
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300 mb-6 max-w-3xl">
+        <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300 mb-4 max-w-3xl">
           {PORTFOLIO_DATA.personal.title}
         </h2>
+
+        {PORTFOLIO_DATA.personal.headline && (
+          <div className="flex flex-wrap items-center justify-center gap-2 mb-6 max-w-3xl">
+            {PORTFOLIO_DATA.personal.headline.split(" | ").map((tag, idx) => (
+              <span
+                key={idx}
+                className="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-medium bg-gradient-to-r from-cyan-500/10 to-violet-500/10 text-cyan-300 border border-cyan-500/30 backdrop-blur-sm"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        )}
 
         {/* Bio Description */}
         <p className="text-base sm:text-lg text-slate-400 max-w-2xl mb-10 leading-relaxed">

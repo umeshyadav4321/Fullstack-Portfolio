@@ -1,8 +1,9 @@
 export interface Project {
   id: string;
   title: string;
-  category: "Full Stack" | "Web Apps" | "Mobile / UI";
+  category: "Full Stack" | "Frontend" | "Web Apps";
   description: string;
+  points?: string[];
   tags: string[];
   image: string;
   liveUrl?: string;
@@ -24,138 +25,188 @@ export interface Experience {
   skills: string[];
 }
 
+export interface Education {
+  degree: string;
+  institution: string;
+  location: string;
+  period: string;
+  certificateUrl?: string;
+}
+
 export const PORTFOLIO_DATA = {
   personal: {
-    name: "Alex Chen",
-    title: "Full-Stack Software Engineer & UI/UX Specialist",
-    bio: "Passionate engineer building high-performance, accessible, and visually stunning web applications with modern technologies like Next.js, React, Node.js, and TypeScript.",
-    status: "Available for full-time roles & high-impact contracts",
-    location: "San Francisco, CA (Open to Remote)",
-    email: "alex.dev@example.com",
-    phone: "+1 (555) 234-5678",
-    avatar: "/profile.jpg",
-    resumeUrl: "/resume.pdf",
+    name: "Umesh Yadav",
+    title: "Full Stack Developer | 3+ Years Experience",
+    headline: "React.js | Next.js | TypeScript | Node.js | PostgreSQL | Docker | GenAI",
+    bio: "Full Stack Developer with 3+ years of experience building scalable web applications, SaaS platforms, dashboards, and workflow-driven systems using React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, and MongoDB. Experienced in developing responsive frontend applications, REST APIs, authentication, role-based access, complex workflows, and database-driven systems. Strong understanding of MERN and PERN stacks with a focus on scalable architecture, performance, and maintainable code.",
+    status: "Available for full-time roles & high-impact projects",
+    location: "Mumbai, Maharashtra, India",
+    email: "umeshyadav3190@gmail.com",
+    phone: "+91 8356857569",
+    avatar: "/profile-clean.png",
+    resumeUrl: "https://drive.google.com/file/d/1g_QSPjQkM2ZAICenSptlZpAFtrXl_B7i/view?usp=drive_link",
     socials: {
-      github: "https://github.com",
-      linkedin: "https://linkedin.com",
-      twitter: "https://x.com",
-      email: "mailto:alex.dev@example.com",
+      github: "https://github.com/umeshyadav4321",
+      linkedin: "https://www.linkedin.com/in/umesh-yadav-developer",
+      email: "mailto:umeshyadav3190@gmail.com",
     },
   },
 
   stats: [
-    { label: "Years Experience", value: "5+" },
-    { label: "Projects Completed", value: "35+" },
-    { label: "Client Satisfaction", value: "100%" },
-    { label: "Code Commits", value: "2.4k+" },
+    { label: "Years Experience", value: "3+" },
+    { label: "Production Platforms", value: "10+" },
+    { label: "Load Time Reduction", value: "30%" },
+    { label: "Manual Overhead Saved", value: "40%" },
   ],
 
   skillCategories: [
     {
       title: "Frontend Engineering",
       skills: [
-        { name: "Next.js", level: "Expert" },
-        { name: "React 19", level: "Expert" },
+        { name: "React.js", level: "Expert" },
+        { name: "Next.js (SSR/Dynamic)", level: "Expert" },
         { name: "TypeScript", level: "Advanced" },
+        { name: "Redux Toolkit", level: "Advanced" },
         { name: "Tailwind CSS", level: "Expert" },
-        { name: "Framer Motion", level: "Advanced" },
-        { name: "Redux / Zustand", level: "Advanced" },
+        { name: "React Hook Form", level: "Advanced" },
+        { name: "Material UI", level: "Advanced" },
+        { name: "HTML5 & CSS3", level: "Expert" },
       ],
     },
     {
-      title: "Backend & APIs",
+      title: "Backend & Databases",
       skills: [
         { name: "Node.js", level: "Expert" },
-        { name: "Express / NestJS", level: "Advanced" },
-        { name: "GraphQL & REST", level: "Expert" },
-        { name: "PostgreSQL / Prisma", level: "Advanced" },
+        { name: "Express.js", level: "Expert" },
+        { name: "RESTful APIs", level: "Expert" },
+        { name: "GraphQL", level: "Advanced" },
+        { name: "JWT Authentication & RBAC", level: "Expert" },
+        { name: "PostgreSQL", level: "Advanced" },
         { name: "MongoDB", level: "Advanced" },
-        { name: "Redis", level: "Intermediate" },
+        { name: "SQL", level: "Advanced" },
       ],
     },
     {
-      title: "DevOps & Cloud",
+      title: "DevOps, Cloud & Tools",
       skills: [
-        { name: "Vercel", level: "Expert" },
-        { name: "Docker", level: "Intermediate" },
-        { name: "AWS S3 / Cloudflare", level: "Intermediate" },
-        { name: "Git / CI/CD", level: "Advanced" },
-        { name: "Jest / Cypress", level: "Advanced" },
+        { name: "Docker & Compose", level: "Advanced" },
+        { name: "Linux Server Management", level: "Advanced" },
+        { name: "PM2 Process Manager", level: "Advanced" },
+        { name: "Bash Scripting", level: "Intermediate" },
+        { name: "Git & GitHub", level: "Expert" },
+        { name: "Postman & pgAdmin", level: "Advanced" },
+        { name: "GenAI & AI-Assisted Dev", level: "Advanced" },
+        { name: "VS Code", level: "Expert" },
       ],
     },
   ] as SkillCategory[],
 
   projects: [
     {
-      id: "quantum-chat",
-      title: "Quantum AI Workspace",
+      id: "media-asset-workflow",
+      title: "Media Asset & Subtitle Workflow Platform",
       category: "Full Stack",
-      description: "Real-time AI collaboration platform with streaming markdown code blocks, multi-agent assistant workflows, and responsive glass design.",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "OpenAI", "WebSockets"],
-      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop",
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
-      featured: true,
-    },
-    {
-      id: "ether-flow",
-      title: "EtherFlow Analytics Dashboard",
-      category: "Web Apps",
-      description: "High-throughput financial analytics engine with real-time interactive charts, customizable widgets, and sleek dark/light cyber aesthetic.",
-      tags: ["React", "Chart.js", "Tailwind CSS", "Node.js", "PostgreSQL"],
+      description: "End-to-end media management platform using the PERN stack to automate media ingestion, monitor asset pipelines, and streamline subtitling operations.",
+      points: [
+        "Built role-based asset portal with JWT authentication across 4 tiers: Superuser, Admin, Subtitler, and Viewer.",
+        "Automated file ingestion using a Linux file-watcher daemon to validate paired MP4/SRT files before unlocking task assignments.",
+        "Containerized multi-service architecture using Docker Compose for consistent local staging and production Linux deployments with PM2."
+      ],
+      tags: ["Next.js", "Node.js", "Express.js", "PostgreSQL", "Docker Compose", "JWT", "Linux"],
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
+      liveUrl: "#",
+      githubUrl: "https://github.com/umeshyadav4321",
       featured: true,
     },
     {
-      id: "nexus-ui-kit",
-      title: "Nexus UI Design System",
-      category: "Mobile / UI",
-      description: "Comprehensive React component library with accessible glassmorphism primitives, micro-animations, and automatic dark theme support.",
-      tags: ["React", "TypeScript", "Tailwind CSS", "Storybook", "Framer Motion"],
-      image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200&auto=format&fit=crop",
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
+      id: "investek-dashboard",
+      title: "Investek Dashboard (Management Application)",
+      category: "Web Apps",
+      description: "Comprehensive financial management system featuring real-time investment metrics, robust authentication, and high-performance forms.",
+      points: [
+        "Built 10+ investment dashboards displaying real-time portfolio metrics, serving 500+ active users.",
+        "Implemented 20+ dynamic forms using React Hook Form, cutting manual processing overhead by 40%.",
+        "Resolved cross-origin (CORS) and security challenges with streamlined JWT authentication flows."
+      ],
+      tags: ["React.js", "Next.js", "TypeScript", "Redux Toolkit", "React Hook Form"],
+      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop",
+      liveUrl: "#",
+      githubUrl: "https://github.com/umeshyadav4321",
       featured: true,
     },
     {
-      id: "cloud-pulse",
-      title: "CloudPulse Server Monitor",
+      id: "tara-mind-admin",
+      title: "Tara Mind Admin (Healthcare Platform)",
       category: "Full Stack",
-      description: "Automated container & server health monitor with real-time alerting, webhook integrations, and historical latency graphs.",
-      tags: ["Next.js", "Node.js", "Docker", "Tailwind CSS", "Redis"],
-      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop",
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
-      featured: false,
+      description: "Enterprise healthcare administrative portal featuring role-based dashboards, appointment scheduling, and scalable clinical record workflows.",
+      points: [
+        "Built a role-based healthcare platform featuring appointment scheduling, dynamic multi-step forms, and data visualization.",
+        "Integrated GraphQL and REST APIs with scalable state architecture for efficient data handling across patient modules.",
+        "Mentored junior developers and conducted code reviews to enforce maintainable frontend standards."
+      ],
+      tags: ["React.js", "Redux", "TypeScript", "GraphQL", "Node.js", "Express.js", "MongoDB"],
+      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1200&auto=format&fit=crop",
+      liveUrl: "#",
+      githubUrl: "https://github.com/umeshyadav4321",
+      featured: true,
     },
   ] as Project[],
 
   experiences: [
     {
-      role: "Senior Full-Stack Engineer",
-      company: "Apex Tech Labs",
-      period: "2023 - Present",
-      location: "San Francisco, CA",
+      role: "Full Stack Developer",
+      company: "Digital Roundabout Solutions Pvt. Ltd.",
+      period: "July 2026 – Present",
+      location: "Mumbai, India",
       description: [
-        "Architected and delivered next-gen cloud dashboard serving over 100k active users using Next.js App Router.",
-        "Reduced page load time by 45% through aggressive bundle optimization and dynamic server components.",
-        "Mentored team of 6 engineers on frontend best practices and TypeScript design patterns.",
+        "Automated Asset Ingestion: Engineered a background file watcher service on Linux to scan, parse metadata, and sync media assets (MP4 and SRT files) securely across remote servers.",
+        "Full-Stack Asset Dashboard: Built an end-to-end media management platform using the PERN stack (PostgreSQL, Express.js, React/Next.js, Node.js) to monitor asset pipelines and streamline subtitling operations.",
+        "Role-Based Access Control (RBAC): Integrated secure JWT authentication supporting 4 user roles (Superuser, Admin, Subtitler, Viewer) to enforce granular permissions and data security.",
+        "Task Assignment Engine: Developed conditional workflow logic to automatically validate paired MP4 and SRT files before unlocking task assignments for subtitlers.",
+        "Lifecycle Tracking: Created bi-directional status tracking dashboards enabling Admins to delegate tasks and Subtitlers to update workflows in real time.",
+        "Containerization & Deployment: Containerized frontend, backend, and PostgreSQL services using Docker and Docker Compose; managed Linux production deployments and process stability via PM2.",
       ],
-      skills: ["Next.js", "TypeScript", "React", "Node.js", "Vercel"],
+      skills: ["PERN Stack", "Next.js", "Node.js", "PostgreSQL", "Docker Compose", "Linux", "JWT", "PM2"],
     },
     {
-      role: "Frontend Engineer",
-      company: "Velocity Digital",
-      period: "2021 - 2023",
-      location: "Remote",
+      role: "Software Engineer (Frontend)",
+      company: "Shertech Information Solutions Pvt Ltd",
+      period: "Dec 2022 – April 2026",
+      location: "Mumbai, India",
       description: [
-        "Built responsive web applications and interactive component libraries for high-growth SaaS clients.",
-        "Integrated dark/light theme systems, real-time WebSocket notifications, and multi-language support.",
-        "Collaborated directly with UI/UX designers to translate Figma designs into pixel-perfect code.",
+        "Built and optimized frontend architecture using React.js, Next.js, and TypeScript.",
+        "Built reusable TypeScript-based components, enhancing code quality and reducing production bugs.",
+        "Improved application performance, reducing load time by 30%.",
+        "Developed healthcare platform with role-based dashboards (RBAC) and GraphQL integration.",
+        "Created investment management application with complex forms and validation workflows.",
+        "Built SEO-friendly applications using Next.js SSR and dynamic routing.",
+        "Managed complex application state using Redux Toolkit, improving data consistency across modules.",
+        "Developed backend APIs using Node.js and Express.",
       ],
-      skills: ["React", "Tailwind CSS", "GraphQL", "Jest", "Framer Motion"],
+      skills: ["React.js", "Next.js", "TypeScript", "Redux Toolkit", "GraphQL", "Tailwind CSS", "Node.js", "Express.js"],
     },
   ] as Experience[],
+
+  education: [
+    {
+      degree: "Full Stack Web Development",
+      institution: "Masai School",
+      location: "Bengaluru, India",
+      period: "Oct 2021 – Sep 2022",
+      certificateUrl: "https://drive.google.com/file/d/1oQGUHyd07JHUOoz6MDibHLhcK-ukhe2d/view?usp=sharing",
+    },
+    {
+      degree: "BSC IT",
+      institution: "SN College of Science & Commerce, University of Mumbai",
+      location: "Bhayander, Mumbai",
+      period: "Jul 2017 – Jul 2020",
+      certificateUrl: "https://drive.google.com/file/d/1K7TbtmfRXabYVhmaPeentAR_2RMmJ_A_/view?usp=sharing",
+    },
+    {
+      degree: "HSC",
+      institution: "Thakur College of Science & Commerce, Maharashtra Board",
+      location: "Kandivali, Mumbai",
+      period: "Jun 2015 – Jun 2017",
+    },
+  ] as Education[],
 };

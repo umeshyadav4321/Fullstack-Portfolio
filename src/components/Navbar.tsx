@@ -25,12 +25,7 @@ export default function Navbar() {
       spread: 70,
       origin: { y: 0.2 },
     });
-    const link = document.createElement("a");
-    link.href = PORTFOLIO_DATA.personal.resumeUrl;
-    link.download = `${PORTFOLIO_DATA.personal.name.replace(/\s+/g, "_")}_Resume.pdf`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    window.open(PORTFOLIO_DATA.personal.resumeUrl, "_blank", "noopener,noreferrer");
   };
 
   const navLinks = [
@@ -38,6 +33,7 @@ export default function Navbar() {
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
     { name: "Experience", href: "#experience" },
+    { name: "Education", href: "#education" },
     { name: "Contact", href: "#contact" },
   ];
 

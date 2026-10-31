@@ -14,22 +14,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Chen | Full-Stack Software Engineer Portfolio",
+  title: "Umesh Yadav | Full Stack Developer Portfolio",
   description:
-    "Portfolio of Alex Chen - Full-Stack Engineer & UI/UX Specialist building modern web applications with Next.js, React, Node.js, and TypeScript.",
+    "Portfolio of Umesh Yadav - Full Stack Developer with 3+ years experience in React.js, Next.js, TypeScript, Node.js, PostgreSQL, Docker & GenAI.",
   keywords: [
-    "Software Engineer",
+    "Umesh Yadav",
     "Full Stack Developer",
-    "Next.js Portfolio",
-    "React Engineer",
-    "TypeScript Developer",
-    "UI/UX Specialist",
+    "React.js Developer",
+    "Next.js Developer",
+    "Node.js",
+    "PostgreSQL",
+    "Docker",
+    "TypeScript",
+    "MERN Stack",
+    "PERN Stack",
   ],
-  authors: [{ name: "Alex Chen" }],
+  authors: [{ name: "Umesh Yadav" }],
   openGraph: {
-    title: "Alex Chen | Full-Stack Software Engineer Portfolio",
+    title: "Umesh Yadav | Full Stack Developer Portfolio",
     description:
-      "Full-Stack Engineer & UI/UX Specialist building modern web applications.",
+      "Full Stack Developer building scalable web applications and SaaS platforms with React, Next.js, Node.js, and PostgreSQL.",
     type: "website",
     locale: "en_US",
   },
