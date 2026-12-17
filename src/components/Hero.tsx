@@ -38,11 +38,11 @@ export default function Hero() {
           <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 via-sky-500 to-violet-600 rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-500 group-hover:scale-105"></div>
           <div className="relative w-44 h-44 sm:w-52 sm:h-52 rounded-full overflow-hidden border-2 border-cyan-400/60 shadow-2xl bg-gradient-to-b from-slate-800/80 via-slate-900 to-slate-950 flex items-center justify-center">
             <Image
-              src="/profile-clean.png"
+              src={PORTFOLIO_DATA.personal.avatar}
               alt={PORTFOLIO_DATA.personal.name}
               fill
               sizes="(max-width: 768px) 176px, 208px"
-              className="object-cover object-top scale-100 group-hover:scale-105 transition-transform duration-500"
+              className="object-cover object-center scale-100 group-hover:scale-105 transition-transform duration-500"
               priority
             />
           </div>

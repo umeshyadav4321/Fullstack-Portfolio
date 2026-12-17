@@ -4,6 +4,7 @@
   :root {
     --bg-primary: #050811;
     --bg-secondary: #0b1120;
+    --bg-nav: #070b17;
     --bg-card: rgba(15, 23, 42, 0.65);
     --bg-card-hover: rgba(30, 41, 59, 0.85);
     --bg-pill: rgba(15, 23, 42, 0.6);
@@ -22,6 +23,7 @@
   .light {
     --bg-primary: #f1f5f9;
     --bg-secondary: #ffffff;
+    --bg-nav: #ffffff;
     --bg-card: rgba(255, 255, 255, 0.88);
     --bg-card-hover: #ffffff;
     --bg-pill: rgba(241, 245, 249, 0.95);
@@ -63,9 +65,7 @@ body {
 }
 
 .glass-nav {
-  background: var(--bg-card);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: var(--bg-nav);
   border-bottom: 1px solid var(--border-glass);
 }
 
