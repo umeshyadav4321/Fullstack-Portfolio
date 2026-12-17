@@ -26,7 +26,6 @@ export default function Navbar() {
       spread: 70,
       origin: { y: 0.2 },
     });
-    window.open(PORTFOLIO_DATA.personal.resumeUrl, "_blank", "noopener,noreferrer");
   };
 
   const navLinks = [
@@ -89,13 +88,16 @@ export default function Navbar() {
           </button>
 
           {/* Resume Download CTA */}
-          <button
+          <a
+            href={PORTFOLIO_DATA.personal.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={handleDownloadResume}
             className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold glass-card border border-cyan-500/30 text-cyan-400 hover:text-white hover:bg-cyan-500/20 transition-all cursor-pointer"
           >
             <Download className="w-4 h-4" />
             <span>Resume</span>
-          </button>
+          </a>
 
           {/* Contact CTA */}
           <a
@@ -145,7 +147,10 @@ export default function Navbar() {
             </a>
           ))}
           <div className="pt-2 border-t border-slate-700/50 flex flex-col gap-3">
-            <button
+            <a
+              href={PORTFOLIO_DATA.personal.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => {
                 setMobileMenuOpen(false);
                 handleDownloadResume();
@@ -154,7 +159,7 @@ export default function Navbar() {
             >
               <Download className="w-4 h-4" />
               Download Resume
-            </button>
+            </a>
             <a
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}

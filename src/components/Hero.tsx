@@ -14,7 +14,6 @@ export default function Hero() {
       spread: 80,
       origin: { y: 0.4 },
     });
-    window.open(PORTFOLIO_DATA.personal.resumeUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -81,13 +80,16 @@ export default function Hero() {
         {/* Action CTA Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mb-12">
           {/* Download Resume Button */}
-          <button
+          <a
+            href={PORTFOLIO_DATA.personal.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={handleDownloadResume}
             className="w-full sm:w-auto px-8 py-3.5 rounded-full glass-card border border-cyan-400/50 text-cyan-300 hover:text-white font-semibold flex items-center justify-center gap-2 hover:bg-cyan-500/20 transition-all hover:scale-105 active:scale-95 shadow-lg cursor-pointer"
           >
             <Download className="w-5 h-5 text-cyan-400" />
             <span>Download Resume</span>
-          </button>
+          </a>
 
           {/* Contact Me Button */}
           <a

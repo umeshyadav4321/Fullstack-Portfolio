@@ -44,7 +44,7 @@ export const PORTFOLIO_DATA = {
     email: "umeshyadav3190@gmail.com",
     phone: "+91 8356857569",
     avatar: "/profile-pro-v2.jpg",
-    resumeUrl: "https://drive.google.com/file/d/1g_QSPjQkM2ZAICenSptlZpAFtrXl_B7i/view?usp=drive_link",
+    resumeUrl: "https://drive.google.com/file/d/1g_QSPjQkM2ZAICenSptlZpAFtrXl_B7i/view",
     socials: {
       github: "https://github.com/umeshyadav4321",
       linkedin: "https://www.linkedin.com/in/umesh-yadav-developer",
